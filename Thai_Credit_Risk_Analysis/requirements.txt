@@ -1,0 +1,14 @@
+# Data processing and numerical analysis
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Excel data processing
+openpyxl
+
+# Jupyter environment
+jupyter
+ipykernel
